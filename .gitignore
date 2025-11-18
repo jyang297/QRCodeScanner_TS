@@ -1,0 +1,89 @@
+# --------------------------------------------------------
+# Node / TypeScript / Electron 项目通用忽略配置
+# --------------------------------------------------------
+
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Output directories
+dist/
+out/
+build/
+release/
+tmp/
+temp/
+
+# Electron specific
+# 打包后的 .asar
+*.asar
+
+# Electron builder output
+/dist_electron/
+electron-build/
+app-builds/
+*.dmg
+*.exe
+*.AppImage
+
+# TypeScript build artifacts
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Compiled JS files (only if TS compiles outside src/)
+# （如果你 tsconfig 把 js 输出到 ./dist，可以忽略 .js）
+# build/**/*.js
+# dist/**/*.js.map
+
+# Logs
+logs/
+*.log
+log.txt
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor specific
+.idea/
+.vscode/
+*.swp
+
+# Mac Finder files
+.AppleDouble
+.LSOverride
+
+# Windows junk
+Desktop.ini
+
+# Temporary files
+*~
+*.tmp
+
+# Coverage / Test output
+coverage/
+nyc_output/
+.jest/
+.cache/
+
+# Parcel / Webpack / Vite cache
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+
+# Optional: if using screenshots temp storage for dev
+screenshots/
+
+# Optional: if storing downloaded QR images temporarily
+qr-cache/
+
